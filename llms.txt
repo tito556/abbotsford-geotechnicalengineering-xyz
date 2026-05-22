@@ -1,0 +1,53 @@
+# Geotechnicalengineering — Abbotsford
+
+> Geotechnical engineering services in Abbotsford, Canada.
+
+## Services
+- [Anchors](https://abbotsford.geotechnicalengineering.xyz/anchors/)
+- [Atterberg Limits](https://abbotsford.geotechnicalengineering.xyz/atterberg-limits/)
+- [Cbr Road](https://abbotsford.geotechnicalengineering.xyz/cbr-road/)
+- [Cpt Test](https://abbotsford.geotechnicalengineering.xyz/cpt-test/)
+- [Deep Excavations](https://abbotsford.geotechnicalengineering.xyz/deep-excavations/)
+- [Excavation Monitoring](https://abbotsford.geotechnicalengineering.xyz/excavation-monitoring/)
+- [Excavations](https://abbotsford.geotechnicalengineering.xyz/excavations/)
+- [Flexible Pavement](https://abbotsford.geotechnicalengineering.xyz/flexible-pavement/)
+- [Footings](https://abbotsford.geotechnicalengineering.xyz/footings/)
+- [Foundations](https://abbotsford.geotechnicalengineering.xyz/foundations/)
+- [Geophysics](https://abbotsford.geotechnicalengineering.xyz/geophysics/)
+- [Grain Size](https://abbotsford.geotechnicalengineering.xyz/grain-size/)
+- [Ground Improvement](https://abbotsford.geotechnicalengineering.xyz/ground-improvement/)
+- [Grouting](https://abbotsford.geotechnicalengineering.xyz/grouting/)
+- [In Situ Permeability](https://abbotsford.geotechnicalengineering.xyz/in-situ-permeability/)
+- [Investigation](https://abbotsford.geotechnicalengineering.xyz/investigation/)
+- [Lab In Situ](https://abbotsford.geotechnicalengineering.xyz/lab-in-situ/)
+- [Laboratory](https://abbotsford.geotechnicalengineering.xyz/laboratory/)
+- [Liquefaction](https://abbotsford.geotechnicalengineering.xyz/liquefaction/)
+- [Masw](https://abbotsford.geotechnicalengineering.xyz/masw/)
+- [Mat Foundations](https://abbotsford.geotechnicalengineering.xyz/mat-foundations/)
+- [Piles](https://abbotsford.geotechnicalengineering.xyz/piles/)
+- [Plate Load Test](https://abbotsford.geotechnicalengineering.xyz/plate-load-test/)
+- [Proctor Tests](https://abbotsford.geotechnicalengineering.xyz/proctor-tests/)
+- [Resistivity](https://abbotsford.geotechnicalengineering.xyz/resistivity/)
+- [Retaining Walls](https://abbotsford.geotechnicalengineering.xyz/retaining-walls/)
+- [Rigid Pavement](https://abbotsford.geotechnicalengineering.xyz/rigid-pavement/)
+- [Road Geotechnics](https://abbotsford.geotechnicalengineering.xyz/road-geotechnics/)
+- [Sand Cone Density](https://abbotsford.geotechnicalengineering.xyz/sand-cone-density/)
+- [Seismic](https://abbotsford.geotechnicalengineering.xyz/seismic/)
+- [Seismic Isolation](https://abbotsford.geotechnicalengineering.xyz/seismic-isolation/)
+- [Seismic Microzonation](https://abbotsford.geotechnicalengineering.xyz/seismic-microzonation/)
+- [Seismic Refraction](https://abbotsford.geotechnicalengineering.xyz/seismic-refraction/)
+- [Slope Stability](https://abbotsford.geotechnicalengineering.xyz/slope-stability/)
+- [Slopes](https://abbotsford.geotechnicalengineering.xyz/slopes/)
+- [Soft Ground Tunnels](https://abbotsford.geotechnicalengineering.xyz/soft-ground-tunnels/)
+- [Spt Drilling](https://abbotsford.geotechnicalengineering.xyz/spt-drilling/)
+- [Stone Columns](https://abbotsford.geotechnicalengineering.xyz/stone-columns/)
+- [Test Pits](https://abbotsford.geotechnicalengineering.xyz/test-pits/)
+- [Triaxial](https://abbotsford.geotechnicalengineering.xyz/triaxial/)
+- [Vibrocompaction](https://abbotsford.geotechnicalengineering.xyz/vibrocompaction/)
+
+## Contact
+- Website: https://abbotsford.geotechnicalengineering.xyz/
+
+## About
+This site provides geotechnical engineering services in Abbotsford, Canada.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
